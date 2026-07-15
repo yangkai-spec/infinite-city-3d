@@ -70,7 +70,7 @@ Proyek kecil ini adalah bukti soal ke mana arah pengembangan software bisa berge
 **Lokal:**
 
 ```bash
-git clone https://github.com/yangkai-spec/infinite-city-3d.git
+git clone https://github.com/dhany-ai/infinite-city-3d.git
 cd infinite-city-3d
 ```
 
@@ -81,7 +81,7 @@ Lalu buka `index.html` langsung di browser (Chrome/Edge/Firefox versi terbaru �
 1. Push repo ini ke GitHub
 2. Buka **Settings → Pages**
 3. Pilih branch `main`, folder `/ (root)`
-4. Tunggu 1–2 menit → game live di `https://yangkai-spec.github.io/infinite-city-3d/`
+4. Tunggu 1–2 menit → game live di `https://dhany-au.github.io/infinite-city-3d/`
 
 ## 📦 Struktur Proyek
 
@@ -100,7 +100,7 @@ Kode di repo ini dirilis di bawah lisensi **MIT** — lihat [LICENSE](LICENSE). 
 
 ## 🙌 Kredit
 
-Dibuat oleh **[yangkai-spec](https://github.com/yangkai-spec)**, diarahkan sepenuhnya lewat *prompt* ke **Claude Sonnet 5** (Anthropic). Digerakkan oleh [Three.js](https://threejs.org/).
+Dibuat oleh **[dhany-ai](https://github.com/dhany-ai)**, diarahkan sepenuhnya lewat *prompt* ke **Claude Sonnet 5** (Anthropic). Digerakkan oleh [Three.js](https://threejs.org/).
 
 ---
 
